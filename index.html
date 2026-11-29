@@ -1,35 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3D Ultimate Racing</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <div id="hud">
-        <h2>🏎️ ULTIMATE RACING</h2>
-        <div>Speed: <span id="speed">0</span> KM/H</div>
-        <div>Score: <span id="score">0</span></div>
+<div id="mobile-controls">
+    <div id="joystick">
+        <div id="stick"></div>
     </div>
 
-    <div id="menu">
-        <h1>3D STREET RACING</h1>
-        <p>Experience the ultimate racing adventure!</p>
-        <p>W / ↑ Accelerate | S / ↓ Brake</p>
-        <p>A / ← Left | D / → Right</p>
-        <button id="start">START GAME</button>
+    <div id="action-buttons">
+        <button id="jumpBtn">JUMP</button>
+        <button id="attackBtn">ATTACK</button>
+        <button id="runBtn">RUN</button>
     </div>
-
-    <div id="gameover" class="hidden">
-        <h1>GAME OVER!</h1>
-        <p>Your Score: <span id="finalScore">0</span></p>
-        <button id="restart">RESTART</button>
-    </div>
-
-    <script type="module" src="game.js"></script>
-
-</body>
-</html>
+</div>
